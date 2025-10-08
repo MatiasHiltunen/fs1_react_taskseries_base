@@ -1,13 +1,23 @@
 
 // Example of using slots in react
 // Drawer component is placed to top of the content in page and all the content is within 'children' here
+
+/* 
+
+Slot/children
+
+<Drawer>
+    <div> Hello </div>
+</Drawer>
+
+*/
 export default function Drawer({children}) {
 
     return <div className="drawer">
         <input id="my-drawer" type="checkbox" className="drawer-toggle" />
         <div className="drawer-content">
      
-            {children}
+            { children /* = <div> Hello </div> */}
         
         </div>
         <div className="drawer-side">

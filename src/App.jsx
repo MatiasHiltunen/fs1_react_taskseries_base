@@ -2,6 +2,7 @@ import { useState } from 'react'
 import Footer from './components/Footer'
 import Header from './components/Header'
 import Drawer from './components/Drawer'
+import Chat from './components/Chat'
 
 // TODO: Signals were found not to be working properly, we'll come back to this!
 // Docs: https://preactjs.com/guide/v10/signals
@@ -24,7 +25,10 @@ export default function App() {
     {/* Check the Drawer.jsx for more context! */}
     <Drawer>
       <Header toggleLangue={toggleLangue} currentLangue={currentLangue}></Header>
-      <main className="h-screen">
+      <main className="h-screen flex-grow justify-items-center">
+
+        <Chat></Chat>
+
         <div className="overflow-x-auto">
           <table className="table">
             {/* head */}
